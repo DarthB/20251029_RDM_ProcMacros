@@ -1,5 +1,10 @@
 /**/target/
 book/
 **/**/tmp.rs
+**/.sqlx
 
 .jj/
+
+mypoints.db
+
+*.env
