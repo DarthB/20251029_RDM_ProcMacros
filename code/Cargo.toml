@@ -6,7 +6,9 @@ members = [
     "a_mypoint_default_derives",
     "b_mypoint_serde",
     "c_mypoint_clap",
-    "d_mypoint_sqlx"
+    "d_mypoint_sqlx",
+    "e_mypoint_custom_derive",
+    "e_mypoint_custom_derive_macros"
 ]
 
 [workspace.dependencies]
