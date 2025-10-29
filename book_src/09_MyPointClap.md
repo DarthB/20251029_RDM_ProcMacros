@@ -14,7 +14,6 @@ Available commands:
   quit         - Exit the application
   help         - Show this help message
 > help add
-Error: Add a new point with x and y coordinates
 
 Usage: mypoint add <X> <Y>
 

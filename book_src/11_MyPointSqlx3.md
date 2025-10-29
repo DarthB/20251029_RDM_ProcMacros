@@ -9,5 +9,6 @@
 - Support for CI with `cargo sqlx prepare`:
   - Check-in the generated offline files,
   - This allows the CI to check sql queries without connecting to a DB.
+- Database Migration Support
 
 Let's explore the code...

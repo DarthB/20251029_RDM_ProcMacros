@@ -24,7 +24,7 @@ fn main() {
     let serialized = serde_json::to_string(&point).unwrap();
     println!("MyPoint JSON: {}", serialized);
 
-    let json = "{\"x\":42.0,\"y\":42.0}";
+    let json = r#"{"x":42.0,"y":42.0}"#;
     let deserialized: MyPoint = serde_json::from_str(&json).unwrap();
     println!("MyPoint in-memory: {:?}", deserialized);
 }
