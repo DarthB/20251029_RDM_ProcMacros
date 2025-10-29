@@ -8,3 +8,4 @@ book/
 mypoints.db
 
 *.env
+.DS_Store

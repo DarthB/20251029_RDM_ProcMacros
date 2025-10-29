@@ -9,7 +9,7 @@ members = [
     "d_mypoint_sqlx",
     "e_mypoint_custom_derive",
     "e_mypoint_custom_derive_macros"
-]
+, "tmp"]
 
 [workspace.dependencies]
 clap = { version = "4", features = ["derive"] }

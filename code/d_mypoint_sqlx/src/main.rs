@@ -113,12 +113,12 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     wait_for_enter("CHECKPOINT - Press Enter to continue...");
 
-    // Close the connection
-    pool.close().await;
-
     // Drop the database
     println!("Clear database...");
     sqlx::query!("DELETE FROM points").execute(&pool).await?;
+
+     // Close the connection
+    pool.close().await;
 
     println!("\nProgram completed!");
     Ok(())
