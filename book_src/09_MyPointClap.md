@@ -2,6 +2,8 @@
 
 > By Kevin B. Knapp and many Contributors.
 
+- [`Clap`](https://docs.rs/clap/latest/clap/) - Expressive Command Line Parsing without Boilerplate.
+
 ```text
 Type 'help' for more information
 

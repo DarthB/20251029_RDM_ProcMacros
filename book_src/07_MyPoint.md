@@ -9,5 +9,4 @@ pub struct MyPoint {
 }
 ```
 
-- Why are Hash, Eq and Ord Special?
-- Should we derive Copy?
+> Before we dig deeper, explore the code...
