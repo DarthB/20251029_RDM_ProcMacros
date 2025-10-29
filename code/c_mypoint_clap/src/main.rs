@@ -95,17 +95,8 @@ fn main() {
                         }
                     },
                     Err(err) => {
-                        // Handle help and other clap errors gracefully
-                        if input == "help" || input == "--help" || input == "-h" {
-                            println!("Available commands:");
-                            println!("  add <x> <y>  - Add a new point with x and y coordinates");
-                            println!("  list         - List all stored points");
-                            println!("  quit         - Exit the application");
-                            println!("  help         - Show this help message");
-                        } else {
-                            println!("Error: {}", err);
-                            println!("Type 'help' for usage information.");
-                        }
+                        println!("Error: {}", err);
+                        println!("Type '--help' or '<cmd> --help` for usage information.");
                     }
                 }
             }
